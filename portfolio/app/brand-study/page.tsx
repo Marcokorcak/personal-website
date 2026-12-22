@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { BrandMark, brandOptions, defaultBrandVariant } from "@/components/brand-mark";
-import { sitePath } from "@/lib/site-path";
+import { portfolioUrl, sitePath } from "@/lib/site-path";
 
 export const metadata: Metadata = {
   title: "Logo Directions — Marco Korcak",
   description: "Eight vector logo directions to compare for Marco Korcak’s portfolio.",
   robots: { index: false, follow: false },
-  alternates: { canonical: "https://marcokorcak.github.io/personal-website/brand-study/" },
+  alternates: { canonical: `${portfolioUrl}brand-study/` },
 };
 
 export default function BrandStudy() {

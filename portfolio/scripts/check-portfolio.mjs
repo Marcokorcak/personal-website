@@ -3,7 +3,8 @@ import { checkPortfolio } from './portfolio-browser-checks.mjs';
 
 const browser = await chromium.launch({
   ...(process.platform === 'darwin' ? { executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' } : {}),
-  headless: true,
+   ...(process.env.PORTFOLIO_CHROME ? { executablePath: process.env.PORTFOLIO_CHROME } : {}),
+    headless: true,
 });
 try {
   const page = await browser.newPage();

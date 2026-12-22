@@ -27,6 +27,7 @@ export function credentialFindings(text) {
 
 export function privateArtifact(filename, deployment = false) {
   const normalized = filename.replaceAll('\\', '/');
+  if (normalized === 'portfolio/public/Marco-Korcak-Resume.pdf' || (deployment && normalized === 'portfolio/out/Marco-Korcak-Resume.pdf')) return false;
   const basename = path.posix.basename(normalized);
   return /^\.env/i.test(basename)
     || /\.(?:pem|key|p12|pfx|pdf|sqlite|sqlite3|db)$/i.test(basename)

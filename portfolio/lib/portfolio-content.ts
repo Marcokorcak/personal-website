@@ -48,6 +48,6 @@ export const toolGroups = [
 ] as const;
 
 export const education = [
-  { degree: "Master of Business Administration (MBA)", concentration: "Concentration in Data Analytics", school: "Louisiana State University Shreveport", dates: "July 2026 — Present" },
+  { degree: "Master of Business Administration (MBA)", concentration: "Concentration in Data Analytics", school: "Louisiana State University Shreveport", dates: "Expected May 2028" },
   { degree: "B.S. Computer Science", concentration: "", school: "Macaulay Honors College, CUNY", dates: "May 2024 · GPA 3.90" },
 ];
